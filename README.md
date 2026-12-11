@@ -111,48 +111,6 @@ This reduces direct dependencies between UI components and the database layer.
 | CollectionItem | Model representing collection items |
 | PhotoCaptureHelper | Camera integration and image preview |
 
-### Project Structure
-
-```text
-NumisTracker/
-├── app/
-│   └── src/
-│       ├── main/
-│       │   ├── java/
-│       │   │   └── com/example/numistracker/
-│       │   │       ├── MainScreen.java
-│       │   │       ├── ItemsListActivity.java
-│       │   │       ├── CoinsActivity.java
-│       │   │       ├── banknotes.java
-│       │   │       ├── PhotoCaptureHelper.java
-│       │   │       ├── data/
-│       │   │       │   ├── DatabaseHelper.java
-│       │   │       │   └── NumisRepository.java
-│       │   │       ├── di/
-│       │   │       │   └── AppContainer.java
-│       │   │       ├── model/
-│       │   │       │   └── CollectionItem.java
-│       │   │       └── viewmodel/
-│       │   │           ├── ItemsViewModel.java
-│       │   │           └── FormViewModel.java
-│       │   ├── res/
-│       │   └── AndroidManifest.xml
-│       ├── test/
-│       │   └── java/
-│       │       └── com/example/numistracker/
-│       │           ├── data/
-│       │           └── viewmodel/
-│       └── androidTest/
-│           └── java/
-│               └── com/example/numistracker/
-│                   └── CollectionNavigationTest.java
-├── apk/
-│   └── app-release.apk
-├── gradle/
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
-```
 
 ## 4. User Flow
 
@@ -373,32 +331,8 @@ Additional Unit tests have been prepared to improve coverage. A newer overall co
 
 The course target is at least 15% automated test coverage.
 
-## 8. Test Accounts
 
-NumisTracker does not require authentication.
-
-There is no login or registration system.
-
-No test usernames or passwords are necessary.
-
-All functionality is available immediately after installation.
-
-## 9. Screenshots
-
-Screenshots of the application can be added to the `screenshots/` directory.
-
-Recommended screenshots include:
-
-- Main screen
-- Coins collection
-- Banknotes collection
-- Add/Edit coin form
-- Add/Edit banknote form
-- Camera and photo preview
-- Light mode
-- Dark mode
-
-## 10. Release APK
+## 8. Release APK
 
 A signed Release APK has been generated for NumisTracker.
 
@@ -457,7 +391,7 @@ The submitted project includes:
 - Signed Release APK
 - README documentation
 
-## 12. Known Limitations and Future Improvements
+## 9. Known Limitations and Future Improvements
 
 NumisTracker currently focuses on offline collection management.
 
